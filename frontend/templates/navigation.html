@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Navigation Platform</title>
+    <meta name="description" content="Intelligent navigation with traffic prediction and multi-agent coordination">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/navigation.css">
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="app-container">
+        <!-- Left Panel - Search & Routes -->
+        <div class="left-panel" id="leftPanel">
+            <!-- Header -->
+            <div class="panel-header">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 4L4 10L16 16L28 10L16 4Z" fill="#3b82f6" />
+                        <path d="M4 16L16 22L28 16" stroke="#3b82f6" stroke-width="2" />
+                        <path d="M4 22L16 28L28 22" stroke="#3b82f6" stroke-width="2" />
+                    </svg>
+                    <h1>AI Navigation</h1>
+                </div>
+            </div>
+
+            <!-- Search Section -->
+            <div class="search-section">
+                <div class="search-input-group">
+                    <div class="input-wrapper">
+                        <svg class="input-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" />
+                            <circle cx="10" cy="10" r="3" fill="currentColor" />
+                        </svg>
+                        <input type="text" id="originInput" placeholder="Choose starting point" autocomplete="off">
+                    </div>
+                    <div class="autocomplete-dropdown" id="originDropdown"></div>
+                </div>
+
+                <div class="search-input-group">
+                    <div class="input-wrapper">
+                        <svg class="input-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L10 18M10 18L6 14M10 18L14 14" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        <input type="text" id="destinationInput" placeholder="Choose destination" autocomplete="off">
+                    </div>
+                    <div class="autocomplete-dropdown" id="destinationDropdown"></div>
+                </div>
+
+                <button class="search-button" id="searchButton">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="currentColor"
+                            stroke-width="2" />
+                    </svg>
+                    Find Routes
+                </button>
+            </div>
+
+            <!-- Loading State -->
+            <div class="loading-state" id="loadingState" style="display: none;">
+                <div class="spinner"></div>
+                <p>Finding best routes...</p>
+            </div>
+
+            <!-- Routes List -->
+            <div class="routes-container" id="routesContainer" style="display: none;">
+                <div class="routes-header">
+                    <h2>Available Routes</h2>
+                    <span class="route-count" id="routeCount">0 routes</span>
+                </div>
+
+                <div class="routes-list" id="routesList">
+                    <!-- Routes will be dynamically inserted here -->
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="navigation-controls" id="navigationControls" style="display: none;">
+                <button class="nav-button primary" id="startNavButton">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 2L18 18L10 14L2 18L10 2Z" fill="currentColor" />
+                    </svg>
+                    Start Navigation
+                </button>
+                <button class="nav-button secondary" id="clearButton">Clear</button>
+            </div>
+        </div>
+
+        <!-- Map Container -->
+        <div class="map-container">
+            <div id="map"></div>
+
+            <!-- Map Controls -->
+            <div class="map-controls">
+                <button class="map-control-btn" id="currentLocationBtn" title="Current Location">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="10" cy="10" r="3" fill="currentColor" />
+                        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Traffic Legend -->
+            <div class="traffic-legend">
+                <div class="legend-title">Traffic Prediction</div>
+                <div class="legend-items">
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #10b981;"></span>
+                        <span>Low</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #f59e0b;"></span>
+                        <span>Medium</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #ef4444;"></span>
+                        <span>High</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/static/js/navigation.js"></script>
+</body>
+
+</html>

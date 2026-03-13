@@ -1,0 +1,1009 @@
+location,day,time,vehicle_count,avg_speed
+Connaught Place,Monday,00:00,48,54
+Connaught Place,Monday,01:00,38,49
+Connaught Place,Monday,02:00,52,42
+Connaught Place,Monday,03:00,30,41
+Connaught Place,Monday,04:00,28,57
+Connaught Place,Monday,05:00,20,45
+Connaught Place,Monday,06:00,33,55
+Connaught Place,Monday,07:00,45,42
+Connaught Place,Monday,08:00,103,12
+Connaught Place,Monday,09:00,101,11
+Connaught Place,Monday,10:00,109,15
+Connaught Place,Monday,11:00,11,55
+Connaught Place,Monday,12:00,42,46
+Connaught Place,Monday,13:00,31,46
+Connaught Place,Monday,14:00,34,51
+Connaught Place,Monday,15:00,36,44
+Connaught Place,Monday,16:00,37,50
+Connaught Place,Monday,17:00,94,24
+Connaught Place,Monday,18:00,141,28
+Connaught Place,Monday,19:00,134,29
+Connaught Place,Monday,20:00,143,12
+Connaught Place,Monday,21:00,46,53
+Connaught Place,Monday,22:00,16,55
+Connaught Place,Monday,23:00,18,41
+Connaught Place,Tuesday,00:00,27,38
+Connaught Place,Tuesday,01:00,34,48
+Connaught Place,Tuesday,02:00,59,43
+Connaught Place,Tuesday,03:00,35,55
+Connaught Place,Tuesday,04:00,11,54
+Connaught Place,Tuesday,05:00,37,49
+Connaught Place,Tuesday,06:00,16,46
+Connaught Place,Tuesday,07:00,17,49
+Connaught Place,Tuesday,08:00,114,23
+Connaught Place,Tuesday,09:00,115,27
+Connaught Place,Tuesday,10:00,83,11
+Connaught Place,Tuesday,11:00,15,56
+Connaught Place,Tuesday,12:00,51,38
+Connaught Place,Tuesday,13:00,38,52
+Connaught Place,Tuesday,14:00,35,46
+Connaught Place,Tuesday,15:00,43,44
+Connaught Place,Tuesday,16:00,45,48
+Connaught Place,Tuesday,17:00,127,24
+Connaught Place,Tuesday,18:00,141,17
+Connaught Place,Tuesday,19:00,132,22
+Connaught Place,Tuesday,20:00,120,24
+Connaught Place,Tuesday,21:00,54,35
+Connaught Place,Tuesday,22:00,34,41
+Connaught Place,Tuesday,23:00,18,58
+Connaught Place,Wednesday,00:00,10,46
+Connaught Place,Wednesday,01:00,17,58
+Connaught Place,Wednesday,02:00,20,53
+Connaught Place,Wednesday,03:00,26,42
+Connaught Place,Wednesday,04:00,44,37
+Connaught Place,Wednesday,05:00,42,39
+Connaught Place,Wednesday,06:00,51,41
+Connaught Place,Wednesday,07:00,50,41
+Connaught Place,Wednesday,08:00,91,11
+Connaught Place,Wednesday,09:00,112,25
+Connaught Place,Wednesday,10:00,102,14
+Connaught Place,Wednesday,11:00,44,46
+Connaught Place,Wednesday,12:00,49,56
+Connaught Place,Wednesday,13:00,36,37
+Connaught Place,Wednesday,14:00,10,37
+Connaught Place,Wednesday,15:00,46,49
+Connaught Place,Wednesday,16:00,23,37
+Connaught Place,Wednesday,17:00,80,14
+Connaught Place,Wednesday,18:00,93,16
+Connaught Place,Wednesday,19:00,106,18
+Connaught Place,Wednesday,20:00,94,19
+Connaught Place,Wednesday,21:00,22,53
+Connaught Place,Wednesday,22:00,41,41
+Connaught Place,Wednesday,23:00,58,54
+Connaught Place,Thursday,00:00,41,38
+Connaught Place,Thursday,01:00,39,39
+Connaught Place,Thursday,02:00,32,41
+Connaught Place,Thursday,03:00,54,49
+Connaught Place,Thursday,04:00,52,38
+Connaught Place,Thursday,05:00,22,41
+Connaught Place,Thursday,06:00,31,36
+Connaught Place,Thursday,07:00,51,47
+Connaught Place,Thursday,08:00,141,15
+Connaught Place,Thursday,09:00,107,21
+Connaught Place,Thursday,10:00,123,29
+Connaught Place,Thursday,11:00,39,45
+Connaught Place,Thursday,12:00,37,59
+Connaught Place,Thursday,13:00,48,35
+Connaught Place,Thursday,14:00,10,59
+Connaught Place,Thursday,15:00,36,59
+Connaught Place,Thursday,16:00,22,43
+Connaught Place,Thursday,17:00,82,16
+Connaught Place,Thursday,18:00,149,17
+Connaught Place,Thursday,19:00,106,18
+Connaught Place,Thursday,20:00,141,14
+Connaught Place,Thursday,21:00,42,53
+Connaught Place,Thursday,22:00,51,46
+Connaught Place,Thursday,23:00,33,49
+Connaught Place,Friday,00:00,41,58
+Connaught Place,Friday,01:00,50,54
+Connaught Place,Friday,02:00,58,51
+Connaught Place,Friday,03:00,21,41
+Connaught Place,Friday,04:00,11,37
+Connaught Place,Friday,05:00,58,39
+Connaught Place,Friday,06:00,58,58
+Connaught Place,Friday,07:00,26,51
+Connaught Place,Friday,08:00,81,11
+Connaught Place,Friday,09:00,133,14
+Connaught Place,Friday,10:00,80,28
+Connaught Place,Friday,11:00,11,55
+Connaught Place,Friday,12:00,53,40
+Connaught Place,Friday,13:00,41,57
+Connaught Place,Friday,14:00,13,57
+Connaught Place,Friday,15:00,20,58
+Connaught Place,Friday,16:00,26,40
+Connaught Place,Friday,17:00,103,14
+Connaught Place,Friday,18:00,149,20
+Connaught Place,Friday,19:00,95,10
+Connaught Place,Friday,20:00,138,15
+Connaught Place,Friday,21:00,25,37
+Connaught Place,Friday,22:00,29,38
+Connaught Place,Friday,23:00,28,37
+Connaught Place,Saturday,00:00,28,54
+Connaught Place,Saturday,01:00,41,41
+Connaught Place,Saturday,02:00,50,35
+Connaught Place,Saturday,03:00,49,41
+Connaught Place,Saturday,04:00,27,42
+Connaught Place,Saturday,05:00,10,45
+Connaught Place,Saturday,06:00,37,59
+Connaught Place,Saturday,07:00,34,52
+Connaught Place,Saturday,08:00,102,19
+Connaught Place,Saturday,09:00,86,25
+Connaught Place,Saturday,10:00,139,26
+Connaught Place,Saturday,11:00,11,35
+Connaught Place,Saturday,12:00,57,46
+Connaught Place,Saturday,13:00,14,39
+Connaught Place,Saturday,14:00,41,57
+Connaught Place,Saturday,15:00,18,43
+Connaught Place,Saturday,16:00,44,53
+Connaught Place,Saturday,17:00,127,25
+Connaught Place,Saturday,18:00,82,29
+Connaught Place,Saturday,19:00,103,10
+Connaught Place,Saturday,20:00,103,29
+Connaught Place,Saturday,21:00,20,51
+Connaught Place,Saturday,22:00,17,38
+Connaught Place,Saturday,23:00,47,42
+Connaught Place,Sunday,00:00,29,37
+Connaught Place,Sunday,01:00,57,59
+Connaught Place,Sunday,02:00,44,59
+Connaught Place,Sunday,03:00,38,52
+Connaught Place,Sunday,04:00,55,52
+Connaught Place,Sunday,05:00,11,56
+Connaught Place,Sunday,06:00,44,50
+Connaught Place,Sunday,07:00,50,38
+Connaught Place,Sunday,08:00,112,13
+Connaught Place,Sunday,09:00,112,23
+Connaught Place,Sunday,10:00,100,25
+Connaught Place,Sunday,11:00,29,58
+Connaught Place,Sunday,12:00,17,41
+Connaught Place,Sunday,13:00,12,51
+Connaught Place,Sunday,14:00,42,50
+Connaught Place,Sunday,15:00,21,53
+Connaught Place,Sunday,16:00,31,57
+Connaught Place,Sunday,17:00,101,23
+Connaught Place,Sunday,18:00,109,15
+Connaught Place,Sunday,19:00,130,17
+Connaught Place,Sunday,20:00,106,11
+Connaught Place,Sunday,21:00,30,35
+Connaught Place,Sunday,22:00,37,49
+Connaught Place,Sunday,23:00,42,39
+Hauz Khas,Monday,00:00,57,53
+Hauz Khas,Monday,01:00,13,37
+Hauz Khas,Monday,02:00,58,51
+Hauz Khas,Monday,03:00,53,48
+Hauz Khas,Monday,04:00,15,37
+Hauz Khas,Monday,05:00,50,39
+Hauz Khas,Monday,06:00,33,51
+Hauz Khas,Monday,07:00,55,55
+Hauz Khas,Monday,08:00,139,10
+Hauz Khas,Monday,09:00,142,10
+Hauz Khas,Monday,10:00,146,27
+Hauz Khas,Monday,11:00,34,44
+Hauz Khas,Monday,12:00,40,56
+Hauz Khas,Monday,13:00,12,42
+Hauz Khas,Monday,14:00,55,58
+Hauz Khas,Monday,15:00,59,49
+Hauz Khas,Monday,16:00,31,57
+Hauz Khas,Monday,17:00,145,19
+Hauz Khas,Monday,18:00,81,26
+Hauz Khas,Monday,19:00,112,18
+Hauz Khas,Monday,20:00,122,25
+Hauz Khas,Monday,21:00,48,44
+Hauz Khas,Monday,22:00,35,37
+Hauz Khas,Monday,23:00,59,59
+Hauz Khas,Tuesday,00:00,33,47
+Hauz Khas,Tuesday,01:00,16,59
+Hauz Khas,Tuesday,02:00,45,47
+Hauz Khas,Tuesday,03:00,29,35
+Hauz Khas,Tuesday,04:00,17,48
+Hauz Khas,Tuesday,05:00,25,48
+Hauz Khas,Tuesday,06:00,21,53
+Hauz Khas,Tuesday,07:00,32,49
+Hauz Khas,Tuesday,08:00,145,28
+Hauz Khas,Tuesday,09:00,104,26
+Hauz Khas,Tuesday,10:00,131,19
+Hauz Khas,Tuesday,11:00,15,49
+Hauz Khas,Tuesday,12:00,52,39
+Hauz Khas,Tuesday,13:00,42,42
+Hauz Khas,Tuesday,14:00,53,46
+Hauz Khas,Tuesday,15:00,14,41
+Hauz Khas,Tuesday,16:00,13,40
+Hauz Khas,Tuesday,17:00,126,12
+Hauz Khas,Tuesday,18:00,134,17
+Hauz Khas,Tuesday,19:00,131,25
+Hauz Khas,Tuesday,20:00,92,27
+Hauz Khas,Tuesday,21:00,51,53
+Hauz Khas,Tuesday,22:00,26,58
+Hauz Khas,Tuesday,23:00,28,57
+Hauz Khas,Wednesday,00:00,35,39
+Hauz Khas,Wednesday,01:00,35,55
+Hauz Khas,Wednesday,02:00,32,43
+Hauz Khas,Wednesday,03:00,21,55
+Hauz Khas,Wednesday,04:00,10,35
+Hauz Khas,Wednesday,05:00,56,36
+Hauz Khas,Wednesday,06:00,41,56
+Hauz Khas,Wednesday,07:00,57,59
+Hauz Khas,Wednesday,08:00,80,25
+Hauz Khas,Wednesday,09:00,140,16
+Hauz Khas,Wednesday,10:00,143,14
+Hauz Khas,Wednesday,11:00,31,57
+Hauz Khas,Wednesday,12:00,12,46
+Hauz Khas,Wednesday,13:00,35,50
+Hauz Khas,Wednesday,14:00,46,56
+Hauz Khas,Wednesday,15:00,38,48
+Hauz Khas,Wednesday,16:00,37,39
+Hauz Khas,Wednesday,17:00,126,26
+Hauz Khas,Wednesday,18:00,141,29
+Hauz Khas,Wednesday,19:00,148,21
+Hauz Khas,Wednesday,20:00,95,25
+Hauz Khas,Wednesday,21:00,30,41
+Hauz Khas,Wednesday,22:00,45,35
+Hauz Khas,Wednesday,23:00,39,39
+Hauz Khas,Thursday,00:00,32,44
+Hauz Khas,Thursday,01:00,14,38
+Hauz Khas,Thursday,02:00,43,54
+Hauz Khas,Thursday,03:00,40,44
+Hauz Khas,Thursday,04:00,28,35
+Hauz Khas,Thursday,05:00,14,47
+Hauz Khas,Thursday,06:00,13,50
+Hauz Khas,Thursday,07:00,33,50
+Hauz Khas,Thursday,08:00,81,26
+Hauz Khas,Thursday,09:00,111,29
+Hauz Khas,Thursday,10:00,103,21
+Hauz Khas,Thursday,11:00,59,37
+Hauz Khas,Thursday,12:00,42,35
+Hauz Khas,Thursday,13:00,52,39
+Hauz Khas,Thursday,14:00,21,37
+Hauz Khas,Thursday,15:00,10,35
+Hauz Khas,Thursday,16:00,49,44
+Hauz Khas,Thursday,17:00,122,21
+Hauz Khas,Thursday,18:00,108,22
+Hauz Khas,Thursday,19:00,91,23
+Hauz Khas,Thursday,20:00,81,28
+Hauz Khas,Thursday,21:00,59,37
+Hauz Khas,Thursday,22:00,32,51
+Hauz Khas,Thursday,23:00,35,42
+Hauz Khas,Friday,00:00,38,44
+Hauz Khas,Friday,01:00,35,36
+Hauz Khas,Friday,02:00,50,41
+Hauz Khas,Friday,03:00,13,55
+Hauz Khas,Friday,04:00,59,47
+Hauz Khas,Friday,05:00,20,58
+Hauz Khas,Friday,06:00,45,59
+Hauz Khas,Friday,07:00,30,59
+Hauz Khas,Friday,08:00,115,19
+Hauz Khas,Friday,09:00,103,12
+Hauz Khas,Friday,10:00,128,12
+Hauz Khas,Friday,11:00,57,38
+Hauz Khas,Friday,12:00,27,51
+Hauz Khas,Friday,13:00,48,58
+Hauz Khas,Friday,14:00,32,39
+Hauz Khas,Friday,15:00,21,51
+Hauz Khas,Friday,16:00,22,57
+Hauz Khas,Friday,17:00,109,26
+Hauz Khas,Friday,18:00,141,29
+Hauz Khas,Friday,19:00,92,28
+Hauz Khas,Friday,20:00,128,13
+Hauz Khas,Friday,21:00,21,43
+Hauz Khas,Friday,22:00,28,46
+Hauz Khas,Friday,23:00,18,41
+Hauz Khas,Saturday,00:00,37,48
+Hauz Khas,Saturday,01:00,40,54
+Hauz Khas,Saturday,02:00,28,49
+Hauz Khas,Saturday,03:00,25,55
+Hauz Khas,Saturday,04:00,14,37
+Hauz Khas,Saturday,05:00,21,59
+Hauz Khas,Saturday,06:00,30,38
+Hauz Khas,Saturday,07:00,32,50
+Hauz Khas,Saturday,08:00,136,16
+Hauz Khas,Saturday,09:00,132,19
+Hauz Khas,Saturday,10:00,137,16
+Hauz Khas,Saturday,11:00,23,39
+Hauz Khas,Saturday,12:00,44,57
+Hauz Khas,Saturday,13:00,38,45
+Hauz Khas,Saturday,14:00,20,52
+Hauz Khas,Saturday,15:00,56,46
+Hauz Khas,Saturday,16:00,18,44
+Hauz Khas,Saturday,17:00,137,21
+Hauz Khas,Saturday,18:00,96,15
+Hauz Khas,Saturday,19:00,86,23
+Hauz Khas,Saturday,20:00,92,17
+Hauz Khas,Saturday,21:00,51,43
+Hauz Khas,Saturday,22:00,59,36
+Hauz Khas,Saturday,23:00,14,39
+Hauz Khas,Sunday,00:00,47,53
+Hauz Khas,Sunday,01:00,17,50
+Hauz Khas,Sunday,02:00,54,35
+Hauz Khas,Sunday,03:00,31,54
+Hauz Khas,Sunday,04:00,26,41
+Hauz Khas,Sunday,05:00,34,47
+Hauz Khas,Sunday,06:00,13,38
+Hauz Khas,Sunday,07:00,15,53
+Hauz Khas,Sunday,08:00,140,21
+Hauz Khas,Sunday,09:00,133,16
+Hauz Khas,Sunday,10:00,98,16
+Hauz Khas,Sunday,11:00,12,47
+Hauz Khas,Sunday,12:00,22,52
+Hauz Khas,Sunday,13:00,37,54
+Hauz Khas,Sunday,14:00,37,42
+Hauz Khas,Sunday,15:00,50,41
+Hauz Khas,Sunday,16:00,10,37
+Hauz Khas,Sunday,17:00,141,26
+Hauz Khas,Sunday,18:00,104,10
+Hauz Khas,Sunday,19:00,117,15
+Hauz Khas,Sunday,20:00,137,21
+Hauz Khas,Sunday,21:00,54,47
+Hauz Khas,Sunday,22:00,56,55
+Hauz Khas,Sunday,23:00,25,56
+Indiranagar,Monday,00:00,30,45
+Indiranagar,Monday,01:00,46,38
+Indiranagar,Monday,02:00,44,53
+Indiranagar,Monday,03:00,29,59
+Indiranagar,Monday,04:00,27,49
+Indiranagar,Monday,05:00,50,51
+Indiranagar,Monday,06:00,23,49
+Indiranagar,Monday,07:00,40,35
+Indiranagar,Monday,08:00,133,12
+Indiranagar,Monday,09:00,95,20
+Indiranagar,Monday,10:00,91,19
+Indiranagar,Monday,11:00,41,50
+Indiranagar,Monday,12:00,17,40
+Indiranagar,Monday,13:00,21,58
+Indiranagar,Monday,14:00,37,55
+Indiranagar,Monday,15:00,17,38
+Indiranagar,Monday,16:00,35,42
+Indiranagar,Monday,17:00,137,27
+Indiranagar,Monday,18:00,107,14
+Indiranagar,Monday,19:00,120,13
+Indiranagar,Monday,20:00,143,26
+Indiranagar,Monday,21:00,18,35
+Indiranagar,Monday,22:00,29,47
+Indiranagar,Monday,23:00,37,50
+Indiranagar,Tuesday,00:00,38,47
+Indiranagar,Tuesday,01:00,55,37
+Indiranagar,Tuesday,02:00,15,52
+Indiranagar,Tuesday,03:00,14,49
+Indiranagar,Tuesday,04:00,34,36
+Indiranagar,Tuesday,05:00,19,58
+Indiranagar,Tuesday,06:00,39,52
+Indiranagar,Tuesday,07:00,54,39
+Indiranagar,Tuesday,08:00,112,10
+Indiranagar,Tuesday,09:00,97,24
+Indiranagar,Tuesday,10:00,128,20
+Indiranagar,Tuesday,11:00,30,59
+Indiranagar,Tuesday,12:00,31,51
+Indiranagar,Tuesday,13:00,22,35
+Indiranagar,Tuesday,14:00,43,43
+Indiranagar,Tuesday,15:00,44,35
+Indiranagar,Tuesday,16:00,30,50
+Indiranagar,Tuesday,17:00,134,15
+Indiranagar,Tuesday,18:00,148,14
+Indiranagar,Tuesday,19:00,82,14
+Indiranagar,Tuesday,20:00,132,14
+Indiranagar,Tuesday,21:00,19,44
+Indiranagar,Tuesday,22:00,28,51
+Indiranagar,Tuesday,23:00,30,48
+Indiranagar,Wednesday,00:00,18,48
+Indiranagar,Wednesday,01:00,10,53
+Indiranagar,Wednesday,02:00,54,47
+Indiranagar,Wednesday,03:00,13,35
+Indiranagar,Wednesday,04:00,58,42
+Indiranagar,Wednesday,05:00,41,36
+Indiranagar,Wednesday,06:00,37,42
+Indiranagar,Wednesday,07:00,48,36
+Indiranagar,Wednesday,08:00,133,12
+Indiranagar,Wednesday,09:00,129,21
+Indiranagar,Wednesday,10:00,144,21
+Indiranagar,Wednesday,11:00,14,59
+Indiranagar,Wednesday,12:00,26,50
+Indiranagar,Wednesday,13:00,56,57
+Indiranagar,Wednesday,14:00,24,39
+Indiranagar,Wednesday,15:00,30,48
+Indiranagar,Wednesday,16:00,11,45
+Indiranagar,Wednesday,17:00,130,16
+Indiranagar,Wednesday,18:00,117,11
+Indiranagar,Wednesday,19:00,117,27
+Indiranagar,Wednesday,20:00,109,24
+Indiranagar,Wednesday,21:00,36,53
+Indiranagar,Wednesday,22:00,43,54
+Indiranagar,Wednesday,23:00,47,35
+Indiranagar,Thursday,00:00,33,49
+Indiranagar,Thursday,01:00,39,57
+Indiranagar,Thursday,02:00,51,53
+Indiranagar,Thursday,03:00,26,39
+Indiranagar,Thursday,04:00,38,38
+Indiranagar,Thursday,05:00,19,58
+Indiranagar,Thursday,06:00,26,44
+Indiranagar,Thursday,07:00,26,54
+Indiranagar,Thursday,08:00,148,11
+Indiranagar,Thursday,09:00,85,11
+Indiranagar,Thursday,10:00,122,25
+Indiranagar,Thursday,11:00,20,53
+Indiranagar,Thursday,12:00,56,59
+Indiranagar,Thursday,13:00,32,57
+Indiranagar,Thursday,14:00,25,45
+Indiranagar,Thursday,15:00,25,42
+Indiranagar,Thursday,16:00,13,42
+Indiranagar,Thursday,17:00,83,12
+Indiranagar,Thursday,18:00,146,27
+Indiranagar,Thursday,19:00,140,28
+Indiranagar,Thursday,20:00,98,14
+Indiranagar,Thursday,21:00,27,44
+Indiranagar,Thursday,22:00,31,55
+Indiranagar,Thursday,23:00,15,35
+Indiranagar,Friday,00:00,14,43
+Indiranagar,Friday,01:00,21,48
+Indiranagar,Friday,02:00,43,51
+Indiranagar,Friday,03:00,23,47
+Indiranagar,Friday,04:00,36,43
+Indiranagar,Friday,05:00,35,59
+Indiranagar,Friday,06:00,56,59
+Indiranagar,Friday,07:00,31,49
+Indiranagar,Friday,08:00,135,20
+Indiranagar,Friday,09:00,142,25
+Indiranagar,Friday,10:00,140,26
+Indiranagar,Friday,11:00,35,38
+Indiranagar,Friday,12:00,10,42
+Indiranagar,Friday,13:00,58,37
+Indiranagar,Friday,14:00,24,49
+Indiranagar,Friday,15:00,31,48
+Indiranagar,Friday,16:00,35,57
+Indiranagar,Friday,17:00,81,22
+Indiranagar,Friday,18:00,105,23
+Indiranagar,Friday,19:00,138,28
+Indiranagar,Friday,20:00,86,12
+Indiranagar,Friday,21:00,56,57
+Indiranagar,Friday,22:00,55,45
+Indiranagar,Friday,23:00,56,47
+Indiranagar,Saturday,00:00,27,40
+Indiranagar,Saturday,01:00,44,53
+Indiranagar,Saturday,02:00,24,59
+Indiranagar,Saturday,03:00,46,44
+Indiranagar,Saturday,04:00,48,59
+Indiranagar,Saturday,05:00,26,41
+Indiranagar,Saturday,06:00,31,46
+Indiranagar,Saturday,07:00,34,51
+Indiranagar,Saturday,08:00,92,29
+Indiranagar,Saturday,09:00,104,13
+Indiranagar,Saturday,10:00,89,12
+Indiranagar,Saturday,11:00,50,47
+Indiranagar,Saturday,12:00,27,49
+Indiranagar,Saturday,13:00,45,49
+Indiranagar,Saturday,14:00,31,36
+Indiranagar,Saturday,15:00,56,42
+Indiranagar,Saturday,16:00,49,51
+Indiranagar,Saturday,17:00,121,18
+Indiranagar,Saturday,18:00,85,29
+Indiranagar,Saturday,19:00,105,11
+Indiranagar,Saturday,20:00,138,22
+Indiranagar,Saturday,21:00,15,39
+Indiranagar,Saturday,22:00,42,55
+Indiranagar,Saturday,23:00,31,55
+Indiranagar,Sunday,00:00,15,40
+Indiranagar,Sunday,01:00,57,38
+Indiranagar,Sunday,02:00,39,45
+Indiranagar,Sunday,03:00,39,58
+Indiranagar,Sunday,04:00,18,57
+Indiranagar,Sunday,05:00,12,53
+Indiranagar,Sunday,06:00,40,42
+Indiranagar,Sunday,07:00,46,38
+Indiranagar,Sunday,08:00,103,15
+Indiranagar,Sunday,09:00,145,29
+Indiranagar,Sunday,10:00,83,24
+Indiranagar,Sunday,11:00,15,56
+Indiranagar,Sunday,12:00,58,58
+Indiranagar,Sunday,13:00,47,53
+Indiranagar,Sunday,14:00,11,49
+Indiranagar,Sunday,15:00,20,42
+Indiranagar,Sunday,16:00,35,53
+Indiranagar,Sunday,17:00,124,21
+Indiranagar,Sunday,18:00,84,15
+Indiranagar,Sunday,19:00,105,13
+Indiranagar,Sunday,20:00,98,29
+Indiranagar,Sunday,21:00,42,54
+Indiranagar,Sunday,22:00,58,46
+Indiranagar,Sunday,23:00,56,35
+Koramangala,Monday,00:00,35,48
+Koramangala,Monday,01:00,47,39
+Koramangala,Monday,02:00,20,38
+Koramangala,Monday,03:00,22,45
+Koramangala,Monday,04:00,12,35
+Koramangala,Monday,05:00,15,52
+Koramangala,Monday,06:00,19,39
+Koramangala,Monday,07:00,32,44
+Koramangala,Monday,08:00,123,11
+Koramangala,Monday,09:00,92,17
+Koramangala,Monday,10:00,81,29
+Koramangala,Monday,11:00,10,39
+Koramangala,Monday,12:00,18,51
+Koramangala,Monday,13:00,18,45
+Koramangala,Monday,14:00,24,58
+Koramangala,Monday,15:00,47,57
+Koramangala,Monday,16:00,44,51
+Koramangala,Monday,17:00,148,21
+Koramangala,Monday,18:00,129,23
+Koramangala,Monday,19:00,88,11
+Koramangala,Monday,20:00,114,10
+Koramangala,Monday,21:00,49,56
+Koramangala,Monday,22:00,38,42
+Koramangala,Monday,23:00,20,43
+Koramangala,Tuesday,00:00,46,48
+Koramangala,Tuesday,01:00,39,37
+Koramangala,Tuesday,02:00,30,39
+Koramangala,Tuesday,03:00,14,53
+Koramangala,Tuesday,04:00,23,38
+Koramangala,Tuesday,05:00,34,47
+Koramangala,Tuesday,06:00,51,59
+Koramangala,Tuesday,07:00,27,42
+Koramangala,Tuesday,08:00,118,17
+Koramangala,Tuesday,09:00,93,28
+Koramangala,Tuesday,10:00,117,10
+Koramangala,Tuesday,11:00,32,49
+Koramangala,Tuesday,12:00,42,59
+Koramangala,Tuesday,13:00,26,35
+Koramangala,Tuesday,14:00,56,57
+Koramangala,Tuesday,15:00,11,48
+Koramangala,Tuesday,16:00,49,42
+Koramangala,Tuesday,17:00,130,16
+Koramangala,Tuesday,18:00,130,15
+Koramangala,Tuesday,19:00,85,12
+Koramangala,Tuesday,20:00,86,28
+Koramangala,Tuesday,21:00,17,44
+Koramangala,Tuesday,22:00,24,49
+Koramangala,Tuesday,23:00,38,35
+Koramangala,Wednesday,00:00,39,41
+Koramangala,Wednesday,01:00,36,38
+Koramangala,Wednesday,02:00,38,40
+Koramangala,Wednesday,03:00,42,39
+Koramangala,Wednesday,04:00,36,57
+Koramangala,Wednesday,05:00,42,38
+Koramangala,Wednesday,06:00,31,36
+Koramangala,Wednesday,07:00,19,39
+Koramangala,Wednesday,08:00,117,22
+Koramangala,Wednesday,09:00,110,24
+Koramangala,Wednesday,10:00,131,24
+Koramangala,Wednesday,11:00,38,42
+Koramangala,Wednesday,12:00,14,49
+Koramangala,Wednesday,13:00,13,46
+Koramangala,Wednesday,14:00,54,36
+Koramangala,Wednesday,15:00,36,53
+Koramangala,Wednesday,16:00,45,38
+Koramangala,Wednesday,17:00,105,20
+Koramangala,Wednesday,18:00,106,14
+Koramangala,Wednesday,19:00,99,20
+Koramangala,Wednesday,20:00,117,15
+Koramangala,Wednesday,21:00,17,57
+Koramangala,Wednesday,22:00,56,48
+Koramangala,Wednesday,23:00,52,46
+Koramangala,Thursday,00:00,35,47
+Koramangala,Thursday,01:00,49,52
+Koramangala,Thursday,02:00,34,35
+Koramangala,Thursday,03:00,56,42
+Koramangala,Thursday,04:00,52,46
+Koramangala,Thursday,05:00,53,38
+Koramangala,Thursday,06:00,57,38
+Koramangala,Thursday,07:00,14,58
+Koramangala,Thursday,08:00,116,17
+Koramangala,Thursday,09:00,110,18
+Koramangala,Thursday,10:00,130,23
+Koramangala,Thursday,11:00,49,43
+Koramangala,Thursday,12:00,31,45
+Koramangala,Thursday,13:00,32,35
+Koramangala,Thursday,14:00,55,39
+Koramangala,Thursday,15:00,30,48
+Koramangala,Thursday,16:00,45,56
+Koramangala,Thursday,17:00,136,10
+Koramangala,Thursday,18:00,142,28
+Koramangala,Thursday,19:00,119,24
+Koramangala,Thursday,20:00,100,24
+Koramangala,Thursday,21:00,18,55
+Koramangala,Thursday,22:00,18,44
+Koramangala,Thursday,23:00,35,43
+Koramangala,Friday,00:00,44,54
+Koramangala,Friday,01:00,34,45
+Koramangala,Friday,02:00,47,36
+Koramangala,Friday,03:00,16,52
+Koramangala,Friday,04:00,36,36
+Koramangala,Friday,05:00,36,51
+Koramangala,Friday,06:00,52,46
+Koramangala,Friday,07:00,33,59
+Koramangala,Friday,08:00,131,15
+Koramangala,Friday,09:00,112,26
+Koramangala,Friday,10:00,108,20
+Koramangala,Friday,11:00,31,52
+Koramangala,Friday,12:00,30,51
+Koramangala,Friday,13:00,16,51
+Koramangala,Friday,14:00,29,43
+Koramangala,Friday,15:00,58,54
+Koramangala,Friday,16:00,31,42
+Koramangala,Friday,17:00,128,16
+Koramangala,Friday,18:00,80,22
+Koramangala,Friday,19:00,130,28
+Koramangala,Friday,20:00,141,26
+Koramangala,Friday,21:00,54,50
+Koramangala,Friday,22:00,49,53
+Koramangala,Friday,23:00,27,35
+Koramangala,Saturday,00:00,23,53
+Koramangala,Saturday,01:00,56,52
+Koramangala,Saturday,02:00,11,56
+Koramangala,Saturday,03:00,37,51
+Koramangala,Saturday,04:00,59,40
+Koramangala,Saturday,05:00,13,35
+Koramangala,Saturday,06:00,17,57
+Koramangala,Saturday,07:00,48,37
+Koramangala,Saturday,08:00,111,19
+Koramangala,Saturday,09:00,113,10
+Koramangala,Saturday,10:00,134,27
+Koramangala,Saturday,11:00,16,42
+Koramangala,Saturday,12:00,10,59
+Koramangala,Saturday,13:00,12,58
+Koramangala,Saturday,14:00,32,42
+Koramangala,Saturday,15:00,56,39
+Koramangala,Saturday,16:00,12,53
+Koramangala,Saturday,17:00,87,11
+Koramangala,Saturday,18:00,114,23
+Koramangala,Saturday,19:00,111,23
+Koramangala,Saturday,20:00,95,13
+Koramangala,Saturday,21:00,46,56
+Koramangala,Saturday,22:00,30,48
+Koramangala,Saturday,23:00,40,57
+Koramangala,Sunday,00:00,57,52
+Koramangala,Sunday,01:00,16,44
+Koramangala,Sunday,02:00,16,35
+Koramangala,Sunday,03:00,32,55
+Koramangala,Sunday,04:00,28,50
+Koramangala,Sunday,05:00,28,38
+Koramangala,Sunday,06:00,38,52
+Koramangala,Sunday,07:00,11,35
+Koramangala,Sunday,08:00,126,14
+Koramangala,Sunday,09:00,99,20
+Koramangala,Sunday,10:00,81,12
+Koramangala,Sunday,11:00,32,57
+Koramangala,Sunday,12:00,21,54
+Koramangala,Sunday,13:00,14,39
+Koramangala,Sunday,14:00,47,43
+Koramangala,Sunday,15:00,43,55
+Koramangala,Sunday,16:00,53,37
+Koramangala,Sunday,17:00,103,26
+Koramangala,Sunday,18:00,109,23
+Koramangala,Sunday,19:00,93,18
+Koramangala,Sunday,20:00,119,11
+Koramangala,Sunday,21:00,54,59
+Koramangala,Sunday,22:00,48,43
+Koramangala,Sunday,23:00,31,45
+Jubilee Hills,Monday,00:00,55,38
+Jubilee Hills,Monday,01:00,35,47
+Jubilee Hills,Monday,02:00,43,57
+Jubilee Hills,Monday,03:00,46,45
+Jubilee Hills,Monday,04:00,15,52
+Jubilee Hills,Monday,05:00,30,44
+Jubilee Hills,Monday,06:00,45,43
+Jubilee Hills,Monday,07:00,47,36
+Jubilee Hills,Monday,08:00,96,14
+Jubilee Hills,Monday,09:00,104,15
+Jubilee Hills,Monday,10:00,106,15
+Jubilee Hills,Monday,11:00,36,42
+Jubilee Hills,Monday,12:00,43,46
+Jubilee Hills,Monday,13:00,54,59
+Jubilee Hills,Monday,14:00,16,44
+Jubilee Hills,Monday,15:00,54,51
+Jubilee Hills,Monday,16:00,35,55
+Jubilee Hills,Monday,17:00,141,23
+Jubilee Hills,Monday,18:00,143,11
+Jubilee Hills,Monday,19:00,133,20
+Jubilee Hills,Monday,20:00,144,28
+Jubilee Hills,Monday,21:00,45,53
+Jubilee Hills,Monday,22:00,35,55
+Jubilee Hills,Monday,23:00,20,42
+Jubilee Hills,Tuesday,00:00,20,38
+Jubilee Hills,Tuesday,01:00,58,41
+Jubilee Hills,Tuesday,02:00,49,37
+Jubilee Hills,Tuesday,03:00,43,57
+Jubilee Hills,Tuesday,04:00,56,58
+Jubilee Hills,Tuesday,05:00,31,39
+Jubilee Hills,Tuesday,06:00,42,38
+Jubilee Hills,Tuesday,07:00,56,54
+Jubilee Hills,Tuesday,08:00,141,22
+Jubilee Hills,Tuesday,09:00,105,11
+Jubilee Hills,Tuesday,10:00,119,26
+Jubilee Hills,Tuesday,11:00,10,59
+Jubilee Hills,Tuesday,12:00,52,42
+Jubilee Hills,Tuesday,13:00,51,59
+Jubilee Hills,Tuesday,14:00,48,37
+Jubilee Hills,Tuesday,15:00,12,52
+Jubilee Hills,Tuesday,16:00,46,46
+Jubilee Hills,Tuesday,17:00,123,28
+Jubilee Hills,Tuesday,18:00,91,28
+Jubilee Hills,Tuesday,19:00,123,26
+Jubilee Hills,Tuesday,20:00,140,26
+Jubilee Hills,Tuesday,21:00,19,59
+Jubilee Hills,Tuesday,22:00,58,49
+Jubilee Hills,Tuesday,23:00,21,50
+Jubilee Hills,Wednesday,00:00,33,53
+Jubilee Hills,Wednesday,01:00,17,55
+Jubilee Hills,Wednesday,02:00,26,57
+Jubilee Hills,Wednesday,03:00,46,56
+Jubilee Hills,Wednesday,04:00,25,40
+Jubilee Hills,Wednesday,05:00,17,59
+Jubilee Hills,Wednesday,06:00,27,59
+Jubilee Hills,Wednesday,07:00,21,49
+Jubilee Hills,Wednesday,08:00,138,18
+Jubilee Hills,Wednesday,09:00,105,24
+Jubilee Hills,Wednesday,10:00,111,19
+Jubilee Hills,Wednesday,11:00,25,41
+Jubilee Hills,Wednesday,12:00,26,57
+Jubilee Hills,Wednesday,13:00,35,55
+Jubilee Hills,Wednesday,14:00,31,41
+Jubilee Hills,Wednesday,15:00,23,49
+Jubilee Hills,Wednesday,16:00,16,43
+Jubilee Hills,Wednesday,17:00,127,17
+Jubilee Hills,Wednesday,18:00,138,27
+Jubilee Hills,Wednesday,19:00,118,12
+Jubilee Hills,Wednesday,20:00,97,19
+Jubilee Hills,Wednesday,21:00,48,51
+Jubilee Hills,Wednesday,22:00,23,58
+Jubilee Hills,Wednesday,23:00,44,46
+Jubilee Hills,Thursday,00:00,54,36
+Jubilee Hills,Thursday,01:00,12,39
+Jubilee Hills,Thursday,02:00,52,42
+Jubilee Hills,Thursday,03:00,35,57
+Jubilee Hills,Thursday,04:00,32,46
+Jubilee Hills,Thursday,05:00,48,49
+Jubilee Hills,Thursday,06:00,58,38
+Jubilee Hills,Thursday,07:00,38,56
+Jubilee Hills,Thursday,08:00,104,22
+Jubilee Hills,Thursday,09:00,112,25
+Jubilee Hills,Thursday,10:00,121,21
+Jubilee Hills,Thursday,11:00,11,57
+Jubilee Hills,Thursday,12:00,44,44
+Jubilee Hills,Thursday,13:00,43,57
+Jubilee Hills,Thursday,14:00,22,47
+Jubilee Hills,Thursday,15:00,27,37
+Jubilee Hills,Thursday,16:00,48,48
+Jubilee Hills,Thursday,17:00,108,26
+Jubilee Hills,Thursday,18:00,141,21
+Jubilee Hills,Thursday,19:00,136,25
+Jubilee Hills,Thursday,20:00,135,21
+Jubilee Hills,Thursday,21:00,56,59
+Jubilee Hills,Thursday,22:00,19,59
+Jubilee Hills,Thursday,23:00,48,54
+Jubilee Hills,Friday,00:00,14,35
+Jubilee Hills,Friday,01:00,39,51
+Jubilee Hills,Friday,02:00,12,47
+Jubilee Hills,Friday,03:00,23,58
+Jubilee Hills,Friday,04:00,39,52
+Jubilee Hills,Friday,05:00,13,52
+Jubilee Hills,Friday,06:00,46,59
+Jubilee Hills,Friday,07:00,57,35
+Jubilee Hills,Friday,08:00,132,23
+Jubilee Hills,Friday,09:00,94,26
+Jubilee Hills,Friday,10:00,147,21
+Jubilee Hills,Friday,11:00,46,39
+Jubilee Hills,Friday,12:00,52,40
+Jubilee Hills,Friday,13:00,48,58
+Jubilee Hills,Friday,14:00,55,58
+Jubilee Hills,Friday,15:00,20,47
+Jubilee Hills,Friday,16:00,43,59
+Jubilee Hills,Friday,17:00,131,13
+Jubilee Hills,Friday,18:00,138,17
+Jubilee Hills,Friday,19:00,99,28
+Jubilee Hills,Friday,20:00,136,18
+Jubilee Hills,Friday,21:00,58,37
+Jubilee Hills,Friday,22:00,15,39
+Jubilee Hills,Friday,23:00,14,56
+Jubilee Hills,Saturday,00:00,56,57
+Jubilee Hills,Saturday,01:00,58,43
+Jubilee Hills,Saturday,02:00,44,54
+Jubilee Hills,Saturday,03:00,58,44
+Jubilee Hills,Saturday,04:00,44,52
+Jubilee Hills,Saturday,05:00,27,51
+Jubilee Hills,Saturday,06:00,33,37
+Jubilee Hills,Saturday,07:00,41,37
+Jubilee Hills,Saturday,08:00,92,24
+Jubilee Hills,Saturday,09:00,147,23
+Jubilee Hills,Saturday,10:00,90,18
+Jubilee Hills,Saturday,11:00,12,43
+Jubilee Hills,Saturday,12:00,12,59
+Jubilee Hills,Saturday,13:00,43,46
+Jubilee Hills,Saturday,14:00,51,43
+Jubilee Hills,Saturday,15:00,24,42
+Jubilee Hills,Saturday,16:00,34,39
+Jubilee Hills,Saturday,17:00,90,11
+Jubilee Hills,Saturday,18:00,117,17
+Jubilee Hills,Saturday,19:00,84,25
+Jubilee Hills,Saturday,20:00,97,15
+Jubilee Hills,Saturday,21:00,46,50
+Jubilee Hills,Saturday,22:00,22,39
+Jubilee Hills,Saturday,23:00,22,51
+Jubilee Hills,Sunday,00:00,59,42
+Jubilee Hills,Sunday,01:00,54,53
+Jubilee Hills,Sunday,02:00,12,58
+Jubilee Hills,Sunday,03:00,49,36
+Jubilee Hills,Sunday,04:00,49,47
+Jubilee Hills,Sunday,05:00,54,35
+Jubilee Hills,Sunday,06:00,15,58
+Jubilee Hills,Sunday,07:00,28,50
+Jubilee Hills,Sunday,08:00,119,10
+Jubilee Hills,Sunday,09:00,138,25
+Jubilee Hills,Sunday,10:00,120,22
+Jubilee Hills,Sunday,11:00,52,47
+Jubilee Hills,Sunday,12:00,34,55
+Jubilee Hills,Sunday,13:00,51,38
+Jubilee Hills,Sunday,14:00,36,40
+Jubilee Hills,Sunday,15:00,16,39
+Jubilee Hills,Sunday,16:00,52,47
+Jubilee Hills,Sunday,17:00,137,28
+Jubilee Hills,Sunday,18:00,110,19
+Jubilee Hills,Sunday,19:00,89,20
+Jubilee Hills,Sunday,20:00,132,16
+Jubilee Hills,Sunday,21:00,40,52
+Jubilee Hills,Sunday,22:00,45,36
+Jubilee Hills,Sunday,23:00,23,47
+Banjara Hills,Monday,00:00,38,46
+Banjara Hills,Monday,01:00,48,36
+Banjara Hills,Monday,02:00,41,47
+Banjara Hills,Monday,03:00,55,51
+Banjara Hills,Monday,04:00,50,51
+Banjara Hills,Monday,05:00,49,36
+Banjara Hills,Monday,06:00,33,47
+Banjara Hills,Monday,07:00,44,50
+Banjara Hills,Monday,08:00,149,28
+Banjara Hills,Monday,09:00,109,16
+Banjara Hills,Monday,10:00,142,24
+Banjara Hills,Monday,11:00,39,39
+Banjara Hills,Monday,12:00,38,56
+Banjara Hills,Monday,13:00,13,54
+Banjara Hills,Monday,14:00,41,38
+Banjara Hills,Monday,15:00,59,38
+Banjara Hills,Monday,16:00,36,51
+Banjara Hills,Monday,17:00,91,26
+Banjara Hills,Monday,18:00,89,10
+Banjara Hills,Monday,19:00,101,27
+Banjara Hills,Monday,20:00,129,23
+Banjara Hills,Monday,21:00,56,46
+Banjara Hills,Monday,22:00,45,37
+Banjara Hills,Monday,23:00,21,41
+Banjara Hills,Tuesday,00:00,38,45
+Banjara Hills,Tuesday,01:00,42,40
+Banjara Hills,Tuesday,02:00,56,49
+Banjara Hills,Tuesday,03:00,41,53
+Banjara Hills,Tuesday,04:00,20,57
+Banjara Hills,Tuesday,05:00,35,36
+Banjara Hills,Tuesday,06:00,55,36
+Banjara Hills,Tuesday,07:00,38,38
+Banjara Hills,Tuesday,08:00,92,18
+Banjara Hills,Tuesday,09:00,118,24
+Banjara Hills,Tuesday,10:00,108,20
+Banjara Hills,Tuesday,11:00,41,36
+Banjara Hills,Tuesday,12:00,56,48
+Banjara Hills,Tuesday,13:00,29,56
+Banjara Hills,Tuesday,14:00,20,37
+Banjara Hills,Tuesday,15:00,26,46
+Banjara Hills,Tuesday,16:00,37,55
+Banjara Hills,Tuesday,17:00,126,25
+Banjara Hills,Tuesday,18:00,138,29
+Banjara Hills,Tuesday,19:00,85,28
+Banjara Hills,Tuesday,20:00,136,14
+Banjara Hills,Tuesday,21:00,12,35
+Banjara Hills,Tuesday,22:00,47,49
+Banjara Hills,Tuesday,23:00,43,37
+Banjara Hills,Wednesday,00:00,58,59
+Banjara Hills,Wednesday,01:00,33,46
+Banjara Hills,Wednesday,02:00,27,49
+Banjara Hills,Wednesday,03:00,53,50
+Banjara Hills,Wednesday,04:00,36,42
+Banjara Hills,Wednesday,05:00,55,59
+Banjara Hills,Wednesday,06:00,26,55
+Banjara Hills,Wednesday,07:00,17,49
+Banjara Hills,Wednesday,08:00,106,23
+Banjara Hills,Wednesday,09:00,129,29
+Banjara Hills,Wednesday,10:00,82,21
+Banjara Hills,Wednesday,11:00,33,37
+Banjara Hills,Wednesday,12:00,29,48
+Banjara Hills,Wednesday,13:00,24,59
+Banjara Hills,Wednesday,14:00,39,48
+Banjara Hills,Wednesday,15:00,16,51
+Banjara Hills,Wednesday,16:00,53,54
+Banjara Hills,Wednesday,17:00,88,15
+Banjara Hills,Wednesday,18:00,127,11
+Banjara Hills,Wednesday,19:00,90,22
+Banjara Hills,Wednesday,20:00,100,27
+Banjara Hills,Wednesday,21:00,39,52
+Banjara Hills,Wednesday,22:00,55,49
+Banjara Hills,Wednesday,23:00,40,40
+Banjara Hills,Thursday,00:00,41,45
+Banjara Hills,Thursday,01:00,54,59
+Banjara Hills,Thursday,02:00,42,40
+Banjara Hills,Thursday,03:00,50,42
+Banjara Hills,Thursday,04:00,20,56
+Banjara Hills,Thursday,05:00,33,43
+Banjara Hills,Thursday,06:00,26,46
+Banjara Hills,Thursday,07:00,55,49
+Banjara Hills,Thursday,08:00,133,29
+Banjara Hills,Thursday,09:00,112,19
+Banjara Hills,Thursday,10:00,119,27
+Banjara Hills,Thursday,11:00,42,36
+Banjara Hills,Thursday,12:00,42,35
+Banjara Hills,Thursday,13:00,50,47
+Banjara Hills,Thursday,14:00,39,35
+Banjara Hills,Thursday,15:00,22,54
+Banjara Hills,Thursday,16:00,35,56
+Banjara Hills,Thursday,17:00,145,15
+Banjara Hills,Thursday,18:00,125,27
+Banjara Hills,Thursday,19:00,94,11
+Banjara Hills,Thursday,20:00,123,26
+Banjara Hills,Thursday,21:00,49,45
+Banjara Hills,Thursday,22:00,12,40
+Banjara Hills,Thursday,23:00,18,40
+Banjara Hills,Friday,00:00,18,41
+Banjara Hills,Friday,01:00,40,43
+Banjara Hills,Friday,02:00,59,46
+Banjara Hills,Friday,03:00,17,42
+Banjara Hills,Friday,04:00,59,54
+Banjara Hills,Friday,05:00,56,41
+Banjara Hills,Friday,06:00,20,54
+Banjara Hills,Friday,07:00,25,38
+Banjara Hills,Friday,08:00,85,12
+Banjara Hills,Friday,09:00,120,19
+Banjara Hills,Friday,10:00,93,20
+Banjara Hills,Friday,11:00,27,56
+Banjara Hills,Friday,12:00,21,57
+Banjara Hills,Friday,13:00,21,47
+Banjara Hills,Friday,14:00,34,47
+Banjara Hills,Friday,15:00,28,57
+Banjara Hills,Friday,16:00,55,38
+Banjara Hills,Friday,17:00,124,17
+Banjara Hills,Friday,18:00,132,28
+Banjara Hills,Friday,19:00,123,27
+Banjara Hills,Friday,20:00,149,27
+Banjara Hills,Friday,21:00,28,56
+Banjara Hills,Friday,22:00,46,58
+Banjara Hills,Friday,23:00,50,37
+Banjara Hills,Saturday,00:00,37,44
+Banjara Hills,Saturday,01:00,44,56
+Banjara Hills,Saturday,02:00,24,35
+Banjara Hills,Saturday,03:00,16,46
+Banjara Hills,Saturday,04:00,58,55
+Banjara Hills,Saturday,05:00,40,58
+Banjara Hills,Saturday,06:00,29,39
+Banjara Hills,Saturday,07:00,13,46
+Banjara Hills,Saturday,08:00,99,27
+Banjara Hills,Saturday,09:00,128,28
+Banjara Hills,Saturday,10:00,115,11
+Banjara Hills,Saturday,11:00,45,36
+Banjara Hills,Saturday,12:00,24,36
+Banjara Hills,Saturday,13:00,45,40
+Banjara Hills,Saturday,14:00,48,44
+Banjara Hills,Saturday,15:00,21,37
+Banjara Hills,Saturday,16:00,54,52
+Banjara Hills,Saturday,17:00,119,24
+Banjara Hills,Saturday,18:00,105,17
+Banjara Hills,Saturday,19:00,121,21
+Banjara Hills,Saturday,20:00,93,23
+Banjara Hills,Saturday,21:00,11,57
+Banjara Hills,Saturday,22:00,46,39
+Banjara Hills,Saturday,23:00,47,47
+Banjara Hills,Sunday,00:00,50,56
+Banjara Hills,Sunday,01:00,56,48
+Banjara Hills,Sunday,02:00,48,59
+Banjara Hills,Sunday,03:00,29,36
+Banjara Hills,Sunday,04:00,48,40
+Banjara Hills,Sunday,05:00,26,59
+Banjara Hills,Sunday,06:00,37,36
+Banjara Hills,Sunday,07:00,44,39
+Banjara Hills,Sunday,08:00,84,10
+Banjara Hills,Sunday,09:00,119,21
+Banjara Hills,Sunday,10:00,135,13
+Banjara Hills,Sunday,11:00,54,57
+Banjara Hills,Sunday,12:00,56,45
+Banjara Hills,Sunday,13:00,19,37
+Banjara Hills,Sunday,14:00,23,50
+Banjara Hills,Sunday,15:00,19,44
+Banjara Hills,Sunday,16:00,21,43
+Banjara Hills,Sunday,17:00,80,14
+Banjara Hills,Sunday,18:00,99,17
+Banjara Hills,Sunday,19:00,122,21
+Banjara Hills,Sunday,20:00,80,29
+Banjara Hills,Sunday,21:00,37,59
+Banjara Hills,Sunday,22:00,52,39
+Banjara Hills,Sunday,23:00,56,39

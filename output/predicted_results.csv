@@ -1,0 +1,119 @@
+timestamp,location,day,time,vehicle_count,avg_speed,congestion
+2026-03-05 00:12:21,"Madurai, Tamil Nadu, India",Unknown,Unknown,289,55.0,Optimal
+2026-03-05 00:12:21,"Madurai, Tamil Nadu, India",Unknown,Unknown,351,55.0,Optimal
+2026-03-05 00:12:34,"Madurai, Tamil Nadu, India",Unknown,Unknown,462,18.0,Heavy
+2026-03-05 00:12:34,"Madurai, Tamil Nadu, India",Unknown,Unknown,626,18.0,Heavy
+2026-03-05 00:12:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,179,5.0,Heavy
+2026-03-05 00:12:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,538,5.0,Heavy
+2026-03-05 00:12:46,"Madurai, Tamil Nadu, India",Unknown,Unknown,457,18.0,Heavy
+2026-03-05 00:12:46,"Madurai, Tamil Nadu, India",Unknown,Unknown,528,18.0,Heavy
+2026-03-05 00:12:47,"Madurai, Tamil Nadu, India",Unknown,Unknown,111,55.0,Optimal
+2026-03-05 00:12:47,"Madurai, Tamil Nadu, India",Unknown,Unknown,659,55.0,Moderate
+2026-03-05 00:12:55,"Madurai, Tamil Nadu, India",Unknown,Unknown,481,18.0,Heavy
+2026-03-05 00:12:55,"Madurai, Tamil Nadu, India",Unknown,Unknown,358,18.0,Heavy
+2026-03-05 00:12:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,223,5.0,Heavy
+2026-03-05 00:12:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,654,5.0,Heavy
+2026-03-05 00:13:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,111,18.0,Heavy
+2026-03-05 00:13:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,415,18.0,Heavy
+2026-03-05 00:13:01,"Madurai, Tamil Nadu, India",Unknown,Unknown,364,55.0,Optimal
+2026-03-05 00:13:01,"Madurai, Tamil Nadu, India",Unknown,Unknown,498,55.0,Moderate
+2026-03-06 14:36:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,369,55.0,Optimal
+2026-03-06 14:36:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,450,55.0,Moderate
+2026-03-06 14:38:46,"Madurai, Tamil Nadu, India",Unknown,Unknown,430,18.0,Heavy
+2026-03-06 14:38:46,"Madurai, Tamil Nadu, India",Unknown,Unknown,394,18.0,Heavy
+2026-03-06 14:38:47,"Madurai, Tamil Nadu, India",Unknown,Unknown,334,5.0,Heavy
+2026-03-06 14:38:47,"Madurai, Tamil Nadu, India",Unknown,Unknown,212,5.0,Heavy
+2026-03-06 14:38:49,"Madurai, Tamil Nadu, India",Unknown,Unknown,354,18.0,Heavy
+2026-03-06 14:38:49,"Madurai, Tamil Nadu, India",Unknown,Unknown,431,18.0,Heavy
+2026-03-06 14:38:57,"Madurai, Tamil Nadu, India",Unknown,Unknown,503,5.0,Heavy
+2026-03-06 14:39:22,"Madurai, Tamil Nadu, India",Unknown,Unknown,137,18.0,Heavy
+2026-03-06 14:39:22,"Madurai, Tamil Nadu, India",Unknown,Unknown,220,18.0,Heavy
+2026-03-06 14:39:23,"Madurai, Tamil Nadu, India",Unknown,Unknown,257,55.0,Optimal
+2026-03-06 14:39:23,"Madurai, Tamil Nadu, India",Unknown,Unknown,438,55.0,Moderate
+2026-03-06 14:40:20,"Madurai, Tamil Nadu, India",Unknown,Unknown,287,18.0,Heavy
+2026-03-06 14:40:20,"Madurai, Tamil Nadu, India",Unknown,Unknown,699,18.0,Heavy
+2026-03-06 14:40:21,"Madurai, Tamil Nadu, India",Unknown,Unknown,224,5.0,Heavy
+2026-03-06 14:40:21,"Madurai, Tamil Nadu, India",Unknown,Unknown,228,5.0,Heavy
+2026-03-06 14:40:25,"Madurai, Tamil Nadu, India",Unknown,Unknown,418,55.0,Moderate
+2026-03-06 14:40:25,"Madurai, Tamil Nadu, India",Unknown,Unknown,342,55.0,Optimal
+2026-03-06 14:41:11,"Madurai, Tamil Nadu, India",Unknown,Unknown,122,55.0,Optimal
+2026-03-06 14:41:11,"Madurai, Tamil Nadu, India",Unknown,Unknown,537,55.0,Moderate
+2026-03-12 20:09:05,"Madurai, Tamil Nadu, India",Unknown,Unknown,353,55.0,Optimal
+2026-03-12 20:09:26,"Madurai, Tamil Nadu, India",Unknown,Unknown,121,18.0,Heavy
+2026-03-12 20:09:26,"Madurai, Tamil Nadu, India",Unknown,Unknown,664,18.0,Heavy
+2026-03-12 20:09:33,"Madurai, Tamil Nadu, India",Unknown,Unknown,102,5.0,Heavy
+2026-03-12 20:09:33,"Madurai, Tamil Nadu, India",Unknown,Unknown,612,5.0,Heavy
+2026-03-12 20:09:36,"Madurai, Tamil Nadu, India",Unknown,Unknown,122,18.0,Heavy
+2026-03-12 20:09:36,"Madurai, Tamil Nadu, India",Unknown,Unknown,284,18.0,Heavy
+2026-03-12 20:09:46,"Madurai, Tamil Nadu, India",Unknown,Unknown,339,55.0,Optimal
+2026-03-12 20:09:46,"Madurai, Tamil Nadu, India",Unknown,Unknown,535,55.0,Moderate
+2026-03-12 20:09:53,"Madurai, Tamil Nadu, India",Unknown,Unknown,392,18.0,Heavy
+2026-03-12 20:09:53,"Madurai, Tamil Nadu, India",Unknown,Unknown,495,18.0,Heavy
+2026-03-12 20:09:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,300,18.0,Heavy
+2026-03-12 20:09:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,354,18.0,Heavy
+2026-03-12 20:09:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,145,5.0,Heavy
+2026-03-12 20:09:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,310,5.0,Heavy
+2026-03-12 20:10:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,193,18.0,Heavy
+2026-03-12 20:10:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,581,18.0,Heavy
+2026-03-12 20:10:07,"Madurai, Tamil Nadu, India",Unknown,Unknown,250,55.0,Optimal
+2026-03-12 20:10:07,"Madurai, Tamil Nadu, India",Unknown,Unknown,222,55.0,Optimal
+2026-03-12 21:23:36,"Madurai, Tamil Nadu, India",Unknown,Unknown,120,55.0,Optimal
+2026-03-12 21:23:36,"Madurai, Tamil Nadu, India",Unknown,Unknown,676,55.0,Moderate
+2026-03-12 21:23:53,"Madurai, Tamil Nadu, India",Unknown,Unknown,392,18.0,Heavy
+2026-03-12 21:23:53,"Madurai, Tamil Nadu, India",Unknown,Unknown,586,18.0,Heavy
+2026-03-12 21:23:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,158,55.0,Optimal
+2026-03-12 21:23:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,231,55.0,Optimal
+2026-03-12 21:23:56,"Madurai, Tamil Nadu, India",Unknown,Unknown,442,55.0,Moderate
+2026-03-12 21:23:57,"Madurai, Tamil Nadu, India",Unknown,Unknown,289,18.0,Heavy
+2026-03-12 21:23:57,"Madurai, Tamil Nadu, India",Unknown,Unknown,267,18.0,Heavy
+2026-03-12 21:23:58,"Madurai, Tamil Nadu, India",Unknown,Unknown,420,55.0,Moderate
+2026-03-12 21:23:58,"Madurai, Tamil Nadu, India",Unknown,Unknown,452,55.0,Moderate
+2026-03-12 21:23:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,641,18.0,Heavy
+2026-03-12 21:23:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,347,18.0,Heavy
+2026-03-12 21:24:02,"Madurai, Tamil Nadu, India",Unknown,Unknown,131,55.0,Optimal
+2026-03-12 21:24:02,"Madurai, Tamil Nadu, India",Unknown,Unknown,353,55.0,Optimal
+2026-03-12 21:24:22,"Madurai, Tamil Nadu, India",Unknown,Unknown,304,18.0,Heavy
+2026-03-12 21:24:22,"Madurai, Tamil Nadu, India",Unknown,Unknown,232,18.0,Heavy
+2026-03-12 21:24:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,499,55.0,Moderate
+2026-03-12 21:24:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,329,55.0,Optimal
+2026-03-12 21:24:49,"Madurai, Tamil Nadu, India",Unknown,Unknown,390,55.0,Optimal
+2026-03-12 21:24:49,"Madurai, Tamil Nadu, India",Unknown,Unknown,557,55.0,Moderate
+2026-03-12 21:25:01,"Madurai, Tamil Nadu, India",Unknown,Unknown,255,18.0,Heavy
+2026-03-12 21:25:01,"Madurai, Tamil Nadu, India",Unknown,Unknown,523,18.0,Heavy
+2026-03-12 21:25:16,"Madurai, Tamil Nadu, India",Unknown,Unknown,154,5.0,Heavy
+2026-03-12 21:25:16,"Madurai, Tamil Nadu, India",Unknown,Unknown,284,5.0,Heavy
+2026-03-12 21:25:35,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,249,55.0,Optimal
+2026-03-12 21:25:35,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,539,55.0,Moderate
+2026-03-12 21:25:35,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,145,55.0,Optimal
+2026-03-12 21:26:08,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,673,55.0,Moderate
+2026-03-12 21:26:13,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,485,55.0,Moderate
+2026-03-12 21:26:27,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,155,55.0,Optimal
+2026-03-12 21:26:27,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,464,55.0,Moderate
+2026-03-12 21:26:27,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,409,55.0,Moderate
+2026-03-12 21:26:32,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,166,18.0,Heavy
+2026-03-12 21:26:32,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,483,18.0,Heavy
+2026-03-12 21:26:32,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,358,18.0,Heavy
+2026-03-12 21:27:58,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,495,18.0,Heavy
+2026-03-12 21:28:22,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,183,5.0,Heavy
+2026-03-12 21:28:22,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,614,5.0,Heavy
+2026-03-12 21:28:22,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,341,5.0,Heavy
+2026-03-12 21:28:32,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,126,55.0,Optimal
+2026-03-12 21:28:32,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,365,55.0,Optimal
+2026-03-12 21:28:32,"Kovvur, East Godavari, Andhra Pradesh, 534350, India",Unknown,Unknown,243,55.0,Optimal
+2026-03-12 21:54:58,"Madurai, Tamil Nadu, India",Unknown,Unknown,112,55.0,Optimal
+2026-03-12 21:54:58,"Madurai, Tamil Nadu, India",Unknown,Unknown,329,55.0,Moderate
+2026-03-12 21:54:58,"Madurai, Tamil Nadu, India",Unknown,Unknown,341,55.0,Moderate
+2026-03-12 21:54:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,124,18.0,Optimal
+2026-03-12 21:54:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,144,18.0,Optimal
+2026-03-12 21:54:59,"Madurai, Tamil Nadu, India",Unknown,Unknown,315,18.0,Moderate
+2026-03-12 21:55:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,190,55.0,Optimal
+2026-03-12 21:55:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,282,55.0,Moderate
+2026-03-12 21:55:00,"Madurai, Tamil Nadu, India",Unknown,Unknown,312,55.0,Moderate
+2026-03-12 21:55:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,331,55.0,Moderate
+2026-03-12 21:55:41,"Madurai, Tamil Nadu, India",Unknown,Unknown,633,55.0,Heavy
+2026-03-12 21:56:09,"Madurai, Tamil Nadu, India",Unknown,Unknown,588,18.0,Heavy
+2026-03-12 21:56:09,"Madurai, Tamil Nadu, India",Unknown,Unknown,465,18.0,Heavy
+2026-03-12 21:56:10,"Madurai, Tamil Nadu, India",Unknown,Unknown,373,5.0,Moderate
+2026-03-12 21:56:10,"Madurai, Tamil Nadu, India",Unknown,Unknown,558,5.0,Heavy
+2026-03-12 21:56:12,"Madurai, Tamil Nadu, India",Unknown,Unknown,442,18.0,Moderate
+2026-03-12 21:56:12,"Madurai, Tamil Nadu, India",Unknown,Unknown,259,18.0,Moderate
